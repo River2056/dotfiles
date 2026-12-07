@@ -128,7 +128,7 @@ next_tab = "ctrl+shift+l"
 previous_tab = "ctrl+shift+h"
 switch_tab = "prefix+1..9"
 rename_tab = "prefix+,"
-goto = "prefix+o"
+# goto = "prefix+o"
 
 split_vertical = "prefix+|"
 split_horizontal = "prefix+-"
@@ -172,3 +172,38 @@ type = "plugin_action"
 command = "local.vim-navigator.right"
 description = "Vim-aware pane right"
 # nvim-herdr-navigation end
+
+# herdr-jumpr
+[[keys.command]]
+key = "prefix+f"          # or "prefix+shift+j" (Ctrl-B J)
+type = "plugin_action"
+command = "herdr-jumpr.jump"
+description = "Quick jump to workspace, remote, tab, pane, or agent"
+
+[[keys.command]]
+key = "prefix+semicolon"  # Ctrl-B ; to mark/unmark current (workspace, tab)
+type = "plugin_action"
+command = "herdr-jumpr.mark"
+description = "Toggle jump mark for current workspace and tab"
+
+# herdr-oil
+[[keys.command]]
+key = "prefix+s"
+type = "plugin_action"
+command = "xav-ie.herdr-oil.edit"
+description = "Edit workspaces and tabs"
+
+# herdr-vipicker
+# prefix+s: switch to / create a workspace (existing workspaces + zoxide dirs)
+[[keys.command]]
+key = "prefix+o"
+type = "plugin_action"
+command = "isseii10.herdr-vipicker.workspace"
+description = "workspace picker"
+
+# prefix+a: jump to a running agent (with output preview)
+[[keys.command]]
+key = "prefix+a"
+type = "plugin_action"
+command = "isseii10.herdr-vipicker.agent"
+description = "agent picker"
