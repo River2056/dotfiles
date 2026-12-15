@@ -213,3 +213,22 @@ key = "prefix+a"
 type = "plugin_action"
 command = "isseii10.herdr-vipicker.agent"
 description = "agent picker"
+
+# herdr-arrange
+[[keys.command]]
+key = "prefix+m"
+type = "plugin_action"
+command = "herdr-arrange.open"
+description = "arrange panes"
+
+[[keys.command]]
+key = "prefix+M"
+type = "plugin_action"
+command = "herdr-arrange.open-tree"
+description = "move pane to…"
+
+# herdr-theme-picker
+[[keys.command]]
+key = "prefix+t"
+type = "plugin_action"
+command = "herdr-theme-picker.open"
