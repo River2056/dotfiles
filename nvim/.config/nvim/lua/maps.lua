@@ -6,9 +6,6 @@ vim.g.mapleader = " "
 -- quick escape from insert mode
 keymap.set("i", "jk", "<Escape>")
 keymap.set("i", "kj", "<Escape>")
--- terminal
-keymap.set("t", "jk", "<C-\\><C-n>")
-keymap.set("t", "kj", "<C-\\><C-n>")
 
 keymap.set("n", "<Leader>aa", ":%y+<Return>")
 keymap.set("n", "<Leader>ss", ":w<Return>")
