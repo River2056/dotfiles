@@ -4,4 +4,6 @@ git:
     pager: delta --dark --paging=never
 gui:
   language: en
+os:
+  editPreset: nvim-remote
 

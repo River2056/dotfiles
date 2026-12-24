@@ -2,12 +2,12 @@ vim.api.nvim_create_autocmd("TermOpen", {
 	group = vim.api.nvim_create_augroup("TerminalKeymaps", { clear = true }),
 	callback = function(event)
 		local opts = { buffer = event.buf }
-		-- Don't delay LazyGit's j/k navigation while waiting for an escape chord.
+		-- Let LazyGit handle Escape and j/k for panel navigation.
 		if vim.bo[event.buf].filetype ~= "lazygit" then
 			vim.keymap.set("t", "jk", [[<C-\><C-n>]], opts)
 			vim.keymap.set("t", "kj", [[<C-\><C-n>]], opts)
+			vim.keymap.set("t", "<esc>", [[<C-\><C-n>]], opts)
 		end
-		vim.keymap.set("t", "<esc>", [[<C-\><C-n>]], opts)
 		vim.keymap.set("t", "<C-h>", [[<C-\><C-n><C-W>h]], opts)
 		vim.keymap.set("t", "<C-j>", [[<C-\><C-n><C-W>j]], opts)
 		vim.keymap.set("t", "<C-k>", [[<C-\><C-n><C-W>k]], opts)
