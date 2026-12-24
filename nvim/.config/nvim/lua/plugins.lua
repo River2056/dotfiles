@@ -210,6 +210,12 @@ local plugins = {
     "https://github.com/sotte/presenting.vim",
     { "akinsho/toggleterm.nvim",          version = "*", config = true },
     {
+        "kdheepak/lazygit.nvim",
+        cmd = { "LazyGit", "LazyGitConfig", "LazyGitCurrentFile", "LazyGitFilter", "LazyGitFilterCurrentFile" },
+        dependencies = { "nvim-lua/plenary.nvim" },
+        keys = { { "<leader>lg", "<cmd>LazyGit<cr>", desc = "LazyGit" } },
+    },
+    {
         "folke/noice.nvim",
         event = "VeryLazy",
         opts = {
